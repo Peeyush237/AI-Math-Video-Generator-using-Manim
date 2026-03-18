@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f6f8ef;
+  --panel: #ffffffcc;
+  --ink: #0f1720;
+  --muted: #4b5563;
+  --accent: #0e7490;
+  --accent-2: #f59e0b;
+  --ok: #166534;
+  --error: #b91c1c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "IBM Plex Sans", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 10% 10%, #fde68a66 0%, transparent 25%),
+    radial-gradient(circle at 90% 20%, #a7f3d055 0%, transparent 30%),
+    linear-gradient(140deg, #f8fafc 0%, #ecfccb 55%, #ecfeff 100%);
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.glass-panel {
+  background: var(--panel);
+  backdrop-filter: blur(8px);
+  border: 1px solid #ffffff80;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  border: 2px solid #cbd5e1;
+  border-top-color: var(--accent);
+  animation: spin 1s linear infinite;
+}
